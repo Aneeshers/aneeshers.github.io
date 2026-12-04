@@ -64,14 +64,16 @@
 }
 
 /* ---------------------------------------------------------------------------
-   Base. Accent colour is #1a11bf (a slightly darkened LaTeX BlueViolet), the
-   same accent used on the resume so the two read as one set.
+   Base. Accent colours are the paper palette (Live Imitation, Finding the
+   Time to Think): blue #2C6FAD for links and highlights, red #C94040 for
+   hover and status marks, so the papers and the site read as one set.
    --------------------------------------------------------------------------- */
 :root {
   --site-font: 'Lato', Verdana, Helvetica, sans-serif;
-  --accent: #2549cb;
-  --accent-hover: #f09228;
-  --accent-soft: color-mix(in srgb, var(--accent) 12%, white);
+  --accent: #2C6FAD;
+  --accent-hover: #C94040;
+  --accent-soft: color-mix(in srgb, var(--accent) 14%, white);
+  --accent-red: #C94040;
   --ink: #1a1a2e;
   /* header layout */
   --bio-w: 63%;
@@ -191,12 +193,12 @@ span.highlight {
 }
 
 .status {
-  color: #8a1c1c;
+  color: var(--accent-red);
   font-weight: 700;
 }
 
 .equal {
-  color: #8a1c1c;
+  color: var(--accent-red);
   font-weight: 700;
 }
 
