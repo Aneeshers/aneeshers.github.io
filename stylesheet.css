@@ -65,15 +65,19 @@
 
 /* ---------------------------------------------------------------------------
    Base. Accent colours are the paper palette (Live Imitation, Finding the
-   Time to Think): blue #2C6FAD for links and highlights, red #C94040 for
-   hover and status marks, so the papers and the site read as one set.
+   Time to Think): blue #2C6FAD and red #C94040, with the papers' exact
+   tints: blue at 14% on white (#E2EBF4, the table highlight), red at 18%
+   (#F5DDDD, the Q1/Q2 badges) and red at 9% (#FAEEEE, the abstract heading
+   and takeaways). Papers and site read as one set.
    --------------------------------------------------------------------------- */
 :root {
   --site-font: 'Lato', Verdana, Helvetica, sans-serif;
   --accent: #2C6FAD;
   --accent-hover: #C94040;
-  --accent-soft: color-mix(in srgb, var(--accent) 14%, white);
+  --accent-soft: #E2EBF4;        /* blue at 14% */
   --accent-red: #C94040;
+  --tint-red: #F5DDDD;           /* red at 18%, badges */
+  --tint-red-soft: #FAEEEE;      /* red at 9%, highlights */
   --ink: #1a1a2e;
   /* header layout */
   --bio-w: 63%;
@@ -193,14 +197,19 @@ span.highlight {
 }
 
 .status {
-  color: var(--accent-red);
+  background-color: var(--tint-red);
+  color: var(--ink);
   font-weight: 700;
+  border-radius: 2px;
+  padding: 0px 3px;
 }
 
 .equal {
   color: var(--accent-red);
   font-weight: 700;
 }
+
+.highlight-red { background-color: var(--tint-red-soft); }
 
 tr.hl { background-color: var(--accent-soft); }
 
